@@ -10,14 +10,7 @@ Welcome to my GitHub profile! I work on construction, facility management (FM) a
 
 ## 🛠️ Technologies & Tools
 
-<img src="icons/power-bi.svg" alt="Power BI" width="84">
-<img src="icons/power-query.svg" alt="Power Query" width="84">
-<img src="icons/excel.svg" alt="Excel" width="84">
-<img src="icons/sql.svg" alt="SQL" width="84">
-<img src="icons/power-apps.svg" alt="Power Apps" width="84">
-<img src="icons/power-automate.svg" alt="Power Automate" width="84">
-<img src="icons/sharepoint.svg" alt="SharePoint" width="84">
-<img src="icons/ai-tools.svg" alt="AI tools" width="84">
+<img src="icons/power-bi.svg" alt="Power BI" width="84"> <img src="icons/power-query.svg" alt="Power Query" width="84"> <img src="icons/excel.svg" alt="Excel" width="84"> <img src="icons/sql.svg" alt="SQL" width="84"> <img src="icons/power-apps.svg" alt="Power Apps" width="84"> <img src="icons/power-automate.svg" alt="Power Automate" width="84"> <img src="icons/sharepoint.svg" alt="SharePoint" width="84"> <img src="icons/ai-tools.svg" alt="AI tools" width="84">
 
 ---
 
