@@ -1,7 +1,5 @@
 # Mohamed Elmansory
 
-<img src="photo.png" alt="Mohamed Elmansory" width="200" align="right">
-
 **Data Analyst for construction projects**
 
 I build dashboards, apps and reports with Power BI, Power Apps, Power Automate and SharePoint, using AI tools.
