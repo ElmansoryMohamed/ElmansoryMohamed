@@ -16,16 +16,6 @@ Welcome to my GitHub profile! I work on construction, facility management (FM) a
 
 ## 📊 Power BI Projects
 
-**💰 IT Budget Dashboard.** Actual cost, budget and forecast of an IT department, by region, IT area and cost type. The data is a public Power BI sample.
-
-<a href="https://app.powerbi.com/view?r=eyJrIjoiZmVjZDBiY2MtNTlmNC00NWQyLTk1M2MtNTgzODdmN2NiZTg2IiwidCI6IjY5ZWYxMDk1LTY4MzktNDE0Yy1iNjQzLTQzOTgzN2Q0ZTkwNCJ9&amp;pageName=ReportSection"><img src="projects/it-budget.png" alt="IT Budget Dashboard" width="640"></a>
-
-<sub>Sample data: obviEnce ©</sub>
-
-[Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiZmVjZDBiY2MtNTlmNC00NWQyLTk1M2MtNTgzODdmN2NiZTg2IiwidCI6IjY5ZWYxMDk1LTY4MzktNDE0Yy1iNjQzLTQzOTgzN2Q0ZTkwNCJ9&pageName=ReportSection) | [Read about the project](https://github.com/ElmansoryMohamed/it-budget-dashboard)
-
-<br>
-
 **☕ Coffee Sales Dashboard.** Sales, busy hours and targets for three coffee shops. The data is a public practice dataset.
 
 <a href="https://app.powerbi.com/view?r=eyJrIjoiZWM0MzRlMWEtMTdlZi00NjYxLTk2NDAtOWY1MWFlZDZiMTA3IiwidCI6IjY5ZWYxMDk1LTY4MzktNDE0Yy1iNjQzLTQzOTgzN2Q0ZTkwNCJ9"><img src="projects/coffee-sales.png" alt="Coffee Sales Dashboard" width="640"></a>
