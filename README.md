@@ -14,6 +14,16 @@ Welcome to my GitHub profile! I work on construction, facility management (FM) a
 
 ---
 
+## 📊 Power BI Projects
+
+**☕ Coffee Sales Dashboard.** Sales, busy hours and targets for three coffee shops. The data is a public practice dataset.
+
+<a href="https://app.powerbi.com/view?r=eyJrIjoiZWM0MzRlMWEtMTdlZi00NjYxLTk2NDAtOWY1MWFlZDZiMTA3IiwidCI6IjY5ZWYxMDk1LTY4MzktNDE0Yy1iNjQzLTQzOTgzN2Q0ZTkwNCJ9"><img src="projects/coffee-sales.png" alt="Coffee Sales Dashboard" width="640"></a>
+
+[Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiZWM0MzRlMWEtMTdlZi00NjYxLTk2NDAtOWY1MWFlZDZiMTA3IiwidCI6IjY5ZWYxMDk1LTY4MzktNDE0Yy1iNjQzLTQzOTgzN2Q0ZTkwNCJ9) | [Read about the project](https://github.com/ElmansoryMohamed/coffee-sales-dashboard)
+
+---
+
 ## 📱 My Main Project
 
 **A phone app for testing and commissioning teams.** It keeps the equipment list, daily activities, attendance, photos and test reports in one place, for more than 1,000 pieces of equipment.
