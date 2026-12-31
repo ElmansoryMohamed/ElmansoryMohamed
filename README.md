@@ -1,24 +1,58 @@
-# Mohamed Elmansory
+# Hi there, I'm Mohamed Elmansory 👋
 
-**Data Analyst for construction projects**
+📍 Based in Saudi Arabia | 💡 From accounting to data and apps
 
-I build dashboards, apps and reports with Power BI, Power Apps, Power Automate and SharePoint, using AI tools.
+_Data Analyst | Project Controller | Cost Analysis Specialist | Power BI | Power Apps_
 
-### My main project
+Welcome to my GitHub profile! I work on construction, facility management (FM) and real estate projects, with more than 7 years in accounting, cost control and data analysis. I build dashboards and reports with Power BI, and simple apps with Power Apps.
 
-A phone app for testing and commissioning teams. It keeps the equipment list, daily activities, attendance, photos and test reports in one place, for more than 1,000 pieces of equipment.
+---
 
-- Each piece of equipment follows five steps in a fixed order. The app does not accept a step too early.
-- Equipment tags are corrected to one form, so records are easy to find.
+## 🛠️ Technologies & Tools
+
+<img src="icons/power-bi.svg" alt="Power BI" width="84">
+<img src="icons/power-query.svg" alt="Power Query" width="84">
+<img src="icons/excel.svg" alt="Excel" width="84">
+<img src="icons/sql.svg" alt="SQL" width="84">
+<img src="icons/power-apps.svg" alt="Power Apps" width="84">
+<img src="icons/power-automate.svg" alt="Power Automate" width="84">
+<img src="icons/sharepoint.svg" alt="SharePoint" width="84">
+<img src="icons/ai-tools.svg" alt="AI tools" width="84">
+
+---
+
+## 📱 My Main Project
+
+**A phone app for testing and commissioning teams.** It keeps the equipment list, daily activities, attendance, photos and test reports in one place, for more than 1,000 pieces of equipment.
+
+- The app shows the next step for each piece of equipment, and does not accept a step too early.
 - Power Automate saves the photos and PDFs, and makes the Excel reports.
-- Engineers, seniors and admins each see what they need.
+- I set the rules and check the result. AI tools help me write the formulas.
 
-The app belongs to a company project, so its files are not shared here. My [portfolio page](https://elmansorymohamed.github.io) has a small model with invented data that you can try.
+The app belongs to a company project, so its files are not shared here.
 
-I also did PMO analyst work on this project: the equipment data, the progress numbers, and reports such as the workflow, the risk register and the responsibility matrix.
+---
 
-### How I work
+## 🌟 Let's Connect!
 
-I set the rules, check the result and ask for changes. AI tools help me write the formulas.
+I'm happy to talk about Power BI, Power Apps and construction projects. Feel free to send me a message.
 
-[Message me on LinkedIn](https://www.linkedin.com/in/mohamed-el-mansory/)
+<a href="https://www.linkedin.com/in/mohamed-el-mansory/"><img src="icons/linkedin.svg" alt="LinkedIn" height="32"></a>
+
+---
+
+## 🎉 Fun Fact
+
+I started my career in accounting. Now I build phone apps for construction sites. 😄
+
+---
+
+```sql
+SELECT role, location, tools
+FROM   people
+WHERE  name = 'Mohamed Elmansory';
+
+-- role:      Data Analyst, Project Controller, Cost Analysis Specialist
+-- location:  Saudi Arabia
+-- tools:     Power BI, Power Apps, Power Automate, SharePoint
+```
